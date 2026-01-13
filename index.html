@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashoka M S | AI/ML Engineer | Data Scientist | Machine Learning Specialist</title>
+    <meta name="description" content="AI/ML Engineer with expertise in Deep Learning, NLP, Computer Vision, and Data Analytics. Skilled in Python, TensorFlow, and building scalable ML solutions.">
+    <meta name="keywords" content="AI Engineer, Machine Learning, Data Scientist, Deep Learning, NLP, Computer Vision, Python, TensorFlow, Data Analytics">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #6C63FF;
+            --secondary-color: #FF6584;
+            --accent-color: #36D1DC;
+            --dark-color: #2A2D43;
+            --light-color: #F8F9FA;
+            --gray-color: #E9ECEF;
+            --text-dark: #333333;
+            --text-light: #6C757D;
+            --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--light-color);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Roboto Slab', serif;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--dark-color);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            font-size: 1rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            bottom: -5px;
+            left: 0;
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--dark-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 180px 0 100px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hero-content {
+            flex: 1;
+            padding-right: 40px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+            animation: fadeInRight 1s ease-out 0.3s both;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.2;
+        }
+
+        .hero h2 {
+            font-size: 1.8rem;
+            color: var(--text-light);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: var(--text-light);
+            max-width: 600px;
+        }
+
+        .keyword-highlight {
+            background: linear-gradient(120deg, rgba(108, 99, 255, 0.1) 0%, rgba(54, 209, 220, 0.1) 100%);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 14px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            color: white;
+            box-shadow: 0 5px 15px rgba(108, 99, 255, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(108, 99, 255, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            transform: translateY(-5px);
+        }
+
+        /* Profile Image Container */
+        .profile-img-container {
+            position: relative;
+            width: 320px;
+            height: 320px;
+            margin: 0 auto;
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 10px solid white;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .profile-frame {
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            right: -15px;
+            bottom: -15px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color), var(--secondary-color));
+            z-index: 1;
+            animation: rotate 20s linear infinite;
+        }
+
+        .profile-img-placeholder {
+            width: 320px;
+            height: 320px;
+            border-radius: 50%;
+            margin: 0 auto;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            border: 10px solid white;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-img-placeholder i {
+            font-size: 4rem;
+            margin-bottom: 15px;
+            animation: pulse 2s infinite;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            display: inline-block;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: var(--text-light);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+        }
+
+        .contact-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-item i {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+        }
+
+        /* Skills Section */
+        .skills-section {
+            background-color: var(--gray-color);
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-category {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+        }
+
+        .skill-category:hover {
+            transform: translateY(-10px);
+        }
+
+        .skill-category h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--gray-color);
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-item {
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            color: white;
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .skill-item:hover {
+            transform: scale(1.05);
+        }
+
+        /* Expertise Section */
+        .expertise-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .expertise-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--card-shadow);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .expertise-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .expertise-card h3 {
+            margin-bottom: 15px;
+        }
+
+        /* Projects Section */
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-img {
+            height: 200px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-content h3 {
+            color: var(--dark-color);
+            margin-bottom: 10px;
+        }
+
+        .project-content p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+
+        .tag {
+            background-color: var(--gray-color);
+            color: var(--text-light);
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+        }
+
+        /* Education & Certifications */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--primary-color);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+            border-radius: 3px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            width: 50%;
+            box-sizing: border-box;
+            margin-bottom: 30px;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.5s, transform 0.5s;
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-content {
+            padding: 20px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: var(--card-shadow);
+            position: relative;
+        }
+
+        .timeline-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .timeline-content .date {
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: white;
+            top: 30px;
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: 0 0 0 4px var(--primary-color);
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            left: -10px;
+            background-color: white;
+            top: 30px;
+            border-radius: 50%;
+            z-index: 1;
+            box-shadow: 0 0 0 4px var(--primary-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 70px 0 30px;
+        }
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .footer-logo span {
+            color: var(--secondary-color);
+        }
+
+        .footer-about p {
+            color: #bbb;
+            max-width: 300px;
+            margin-bottom: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-5px);
+        }
+
+        .footer-links h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            color: #bbb;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--primary-color);
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #bbb;
+            font-size: 0.9rem;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Image Upload Area */
+        .image-upload-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .image-upload-label {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            color: white;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 500;
+            margin-top: 15px;
+        }
+
+        .image-upload-label:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(108, 99, 255, 0.3);
+        }
+
+        #imageUpload {
+            display: none;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .hero-content {
+                padding-right: 0;
+                margin-bottom: 50px;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .timeline::after {
+                left: 31px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+                text-align: left;
+            }
+            
+            .timeline-item:nth-child(even) {
+                left: 0;
+            }
+            
+            .timeline-item:nth-child(odd) .timeline-content::after,
+            .timeline-item:nth-child(even) .timeline-content::after {
+                left: 20px;
+                right: auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: white;
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                text-align: center;
+            }
+            
+            nav ul.active {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 250px;
+                text-align: center;
+            }
+            
+            .profile-img-container,
+            .profile-img-placeholder {
+                width: 250px;
+                height: 250px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .profile-img-container,
+            .profile-img-placeholder {
+                width: 220px;
+                height: 220px;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Ashoka<span> M S</span></a>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#expertise">Expertise</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Ashoka M S</h1>
+                <h2>AI/ML Engineer | Data Scientist | Machine Learning Specialist</h2>
+                <p>Results-driven <span class="keyword-highlight">Artificial Intelligence</span> and <span class="keyword-highlight">Machine Learning</span> professional with hands-on experience in developing <span class="keyword-highlight">predictive models</span>, <span class="keyword-highlight">data-driven applications</span>, and <span class="keyword-highlight">scalable ML solutions</span>. Proficient in <span class="keyword-highlight">Python</span>, <span class="keyword-highlight">Deep Learning</span>, <span class="keyword-highlight">NLP</span>, and <span class="keyword-highlight">Computer Vision</span> with expertise in <span class="keyword-highlight">data analysis</span>, <span class="keyword-highlight">statistical modeling</span>, and <span class="keyword-highlight">algorithm development</span>.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Download Resume</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-img-container">
+                    <div class="profile-frame"></div>
+                    <!-- Replace the src with your actual image URL or path -->
+                    <img src="C:\Users\ASHOKA MS\Pictures\ashok1.jpg" 
+                         alt="Ashoka M S - AI/ML Engineer" 
+                         class="profile-img"
+                         id="profileImage">
+                    <!-- Fallback if image doesn't load -->
+                    <div class="profile-img-placeholder" id="imagePlaceholder" style="display: none;">
+                        <i class="fas fa-user-circle"></i>
+                        <span>Add Your Photo</span>
+                    </div>
+                </div>
+                <div class="image-upload-container">
+                    <label for="imageUpload" class="image-upload-label">
+                        <i class="fas fa-camera"></i> Upload Your Photo
+                    </label>
+                    <input type="file" id="imageUpload" accept="image/*">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Professional Summary</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Detail-oriented <span class="keyword-highlight">AI/ML Engineer</span> and <span class="keyword-highlight">Data Analyst</span> with a strong foundation in <span class="keyword-highlight">supervised</span> and <span class="keyword-highlight">unsupervised learning</span>, <span class="keyword-highlight">neural networks</span>, and <span class="keyword-highlight">predictive analytics</span>. Experienced in building <span class="keyword-highlight">end-to-end machine learning pipelines</span> from data collection and <span class="keyword-highlight">feature engineering</span> to model deployment and <span class="keyword-highlight">performance optimization</span>.</p>
+                    <p>Currently pursuing Bachelor of Engineering in <span class="keyword-highlight">Artificial Intelligence & Machine Learning</span> at BGS IT College with expected CGPA of 7.25. Passionate about solving complex problems using <span class="keyword-highlight">data science methodologies</span> and <span class="keyword-highlight">statistical analysis</span> to drive business insights and decision-making.</p>
+                    <p>Seeking an entry-level <span class="keyword-highlight">AI/ML Engineer</span>, <span class="keyword-highlight">Data Scientist</span>, or <span class="keyword-highlight">Data Analyst</span> role to apply technical skills in <span class="keyword-highlight">model development</span>, <span class="keyword-highlight">data visualization</span>, and <span class="keyword-highlight">business intelligence</span> to contribute to innovative AI solutions.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Mudigere, Mandya District, Karnataka 571811</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 8904151827</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>ashokmsash@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-skills">
+                    <div class="skill-category">
+                        <h3>Core Competencies</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">Machine Learning</div>
+                            <div class="skill-item">Deep Learning</div>
+                            <div class="skill-item">Data Analysis</div>
+                            <div class="skill-item">Predictive Modeling</div>
+                            <div class="skill-item">Statistical Analysis</div>
+                            <div class="skill-item">Natural Language Processing</div>
+                            <div class="skill-item">Computer Vision</div>
+                            <div class="skill-item">Big Data Analytics</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise" id="expertise">
+        <div class="container">
+            <div class="section-title">
+                <h2>Areas of Expertise</h2>
+            </div>
+            <div class="expertise-container">
+                <div class="expertise-card">
+                    <div class="expertise-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Machine Learning</h3>
+                    <p>Supervised & Unsupervised Learning, Regression, Classification, Clustering, Dimensionality Reduction</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Natural Language Processing</h3>
+                    <p>Text Classification, Sentiment Analysis, Named Entity Recognition, Text Generation, Transformers</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Computer Vision</h3>
+                    <p>Image Classification, Object Detection, Image Segmentation, CNN Architectures, OpenCV</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Data Analytics</h3>
+                    <p>Data Visualization, Statistical Analysis, Predictive Analytics, Business Intelligence, Dashboard Creation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2>Technical Skills</h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">R</div>
+                        <div class="skill-item">Java</div>
+                        <div class="skill-item">C</div>
+                        <div class="skill-item">C++</div>
+                        <div class="skill-item">SQL</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>ML & AI Frameworks</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">Scikit-learn</div>
+                        <div class="skill-item">TensorFlow</div>
+                        <div class="skill-item">Keras</div>
+                        <div class="skill-item">PyTorch</div>
+                        <div class="skill-item">OpenCV</div>
+                        <div class="skill-item">NLTK</div>
+                        <div class="skill-item">spaCy</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Data Science Libraries</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">Pandas</div>
+                        <div class="skill-item">NumPy</div>
+                        <div class="skill-item">Matplotlib</div>
+                        <div class="skill-item">Seaborn</div>
+                        <div class="skill-item">Plotly</div>
+                        <div class="skill-item">SciPy</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Technologies</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">Git</div>
+                        <div class="skill-item">GitHub</div>
+                        <div class="skill-item">Docker</div>
+                        <div class="skill-item">Jupyter Notebook</div>
+                        <div class="skill-item">VS Code</div>
+                        <div class="skill-item">MySQL</div>
+                        <div class="skill-item">MongoDB</div>
+                        <div class="skill-item">Tableau</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Projects</h2>
+            </div>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-img">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Car Rental Portal</h3>
+                        <p>Developed a full-stack responsive online car rental platform implementing <span class="keyword-highlight">secure authentication</span>, <span class="keyword-highlight">advanced search filters</span>, and <span class="keyword-highlight">payment gateway integration</span>. Created an <span class="keyword-highlight">admin dashboard</span> for inventory management, booking tracking, and transaction monitoring. Optimized for <span class="keyword-highlight">cross-platform compatibility</span> and <span class="keyword-highlight">scalability</span>.</p>
+                        <div class="project-tags">
+                            <span class="tag">Full-Stack Development</span>
+                            <span class="tag">UI/UX Design</span>
+                            <span class="tag">Payment Integration</span>
+                            <span class="tag">Responsive Design</span>
+                            <span class="tag">Database Management</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Employee Performance Analysis System</h3>
+                        <p>Built a comprehensive <span class="keyword-highlight">data analytics</span> and <span class="keyword-highlight">visualization</span> system using R for employee performance evaluation. Developed <span class="keyword-highlight">interactive dashboards</span> with key performance indicators (KPIs) to track productivity metrics. Implemented <span class="keyword-highlight">predictive models</span> for performance forecasting and <span class="keyword-highlight">data-driven insights</span> for management decision-making.</p>
+                        <div class="project-tags">
+                            <span class="tag">R Programming</span>
+                            <span class="tag">Data Visualization</span>
+                            <span class="tag">Dashboard Development</span>
+                            <span class="tag">Predictive Analytics</span>
+                            <span class="tag">Business Intelligence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <i class="fas fa-comment-medical"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Medical Text Classification (Conceptual)</h3>
+                        <p>Conceptualized an <span class="keyword-highlight">NLP-based system</span> for medical text classification using <span class="keyword-highlight">transformers</span> and <span class="keyword-highlight">deep learning</span> techniques. Designed architecture for <span class="keyword-highlight">named entity recognition</span> and <span class="keyword-highlight">sentiment analysis</span> on medical documents. Planned implementation with <span class="keyword-highlight">BERT</span> and <span class="keyword-highlight">bi-directional LSTM</span> networks for improved accuracy.</p>
+                        <div class="project-tags">
+                            <span class="tag">Natural Language Processing</span>
+                            <span class="tag">Deep Learning</span>
+                            <span class="tag">Transformers</span>
+                            <span class="tag">Healthcare Analytics</span>
+                            <span class="tag">Text Mining</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications Section -->
+    <section class="education" id="education">
+        <div class="container">
+            <div class="section-title">
+                <h2>Education & Certifications</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Bachelor of Engineering in AI & ML</h3>
+                        <div class="date">2022 - Present (Expected Graduation: 2026)</div>
+                        <p>BGS IT College | CGPA: 7.25</p>
+                        <p><span class="keyword-highlight">Relevant Coursework:</span> Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, Data Structures & Algorithms, Statistics for Data Science, Big Data Analytics</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Generative AI Foundation</h3>
+                        <div class="date">2024</div>
+                        <p>Infosys Springboard</p>
+                        <p><span class="keyword-highlight">Skills Acquired:</span> Generative Models, GANs, Transformer Architectures, Prompt Engineering, AI Ethics</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Data Analyst Certificate</h3>
+                        <div class="date">2024</div>
+                        <p>HP Foundation</p>
+                        <p><span class="keyword-highlight">Skills Acquired:</span> Data Analysis, Statistical Methods, Data Visualization, Business Intelligence, Reporting</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Data Structures in Python</h3>
+                        <div class="date">2024</div>
+                        <p>Great Learning</p>
+                        <p><span class="keyword-highlight">Skills Acquired:</span> Advanced Python, Algorithm Design, Time Complexity Analysis, Problem Solving</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>R Programming Certification</h3>
+                        <div class="date">2023</div>
+                        <p>IIT Bombay (Soft Skill Program)</p>
+                        <p><span class="keyword-highlight">Skills Acquired:</span> R Programming, Statistical Computing, Data Manipulation, Visualization Techniques</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>12th Grade (PUC)</h3>
+                        <div class="date">2022</div>
+                        <p>SGS PU College | Percentage: 72.5%</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>10th Grade (SSLC)</h3>
+                        <div class="date">2020</div>
+                        <p>Percentage: 89.42%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">Ashoka<span>MS</span></div>
+                    <p>AI/ML Engineer & Data Scientist with expertise in developing machine learning models, data-driven applications, and analytical solutions for business intelligence.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/student-codemaster" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/ashoka-ms" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:ashokmsash@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                        <a href="tel:+918904151827" title="Phone"><i class="fas fa-phone"></i></a>
+                        <a href="#" title="Download Resume" id="downloadResume"><i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Professional Summary</a></li>
+                        <li><a href="#expertise">Areas of Expertise</a></li>
+                        <li><a href="#skills">Technical Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#education">Education & Certifications</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Mudigere, Mandya, Karnataka 571811</li>
+                        <li><i class="fas fa-phone"></i> +91 8904151827</li>
+                        <li><i class="fas fa-envelope"></i> ashokmsash@gmail.com</li>
+                        <li><i class="fas fa-globe"></i> GitHub: student-codemaster</li>
+                        <li><i class="fab fa-linkedin"></i> LinkedIn: ashoka-ms</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Ashoka M S. All Rights Reserved. | AI/ML Engineer | Data Scientist | Machine Learning Specialist</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileToggle.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#navMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Timeline Animation on Scroll
+        const timelineItems = document.querySelectorAll('.timeline-item');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        timelineItems.forEach(item => {
+            observer.observe(item);
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.05)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+        
+        // Add animation to skill items on hover
+        document.querySelectorAll('.skill-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.05)';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+        
+        // Add resume download functionality
+        document.getElementById('downloadResume').addEventListener('click', function(e) {
+            e.preventDefault();
+            // In a real implementation, this would link to your actual resume PDF
+            const resumeContent = `
+                ASHOKA M S
+                AI/ML Engineer | Data Scientist
+                
+                Contact Information:
+                Address: Mudigere, Mandya District, Karnataka 571811
+                Phone: +91 8904151827
+                Email: ashokmsash@gmail.com
+                GitHub: https://github.com/student-codemaster
+                LinkedIn: https://linkedin.com/in/ashoka-ms
+                
+                PROFESSIONAL SUMMARY:
+                Results-driven AI/ML Engineer with expertise in Python, Deep Learning, NLP, 
+                and Computer Vision. Experienced in building predictive models and data-driven 
+                solutions. Seeking entry-level AI/ML Engineer or Data Analyst role.
+                
+                EDUCATION:
+                BE in AI & ML (2022-2026) - BGS IT College (CGPA: 7.25)
+                12th Grade - SGS PU College (72.5%)
+                10th Grade - (89.42%)
+                
+                TECHNICAL SKILLS:
+                Python, R, Java, C, C++, SQL
+                ML Frameworks: Scikit-learn, TensorFlow, PyTorch, Keras
+                Data Science: Pandas, NumPy, Matplotlib, Seaborn
+                Tools: Git, Docker, Jupyter, VS Code
+                
+                CERTIFICATIONS:
+                R Programming (IIT Bombay), Data Structures in Python (Great Learning),
+                Generative AI Foundation (Infosys), Data Analyst (HP Foundation)
+            `;
+            
+            const blob = new Blob([resumeContent], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Ashoka_MS_Resume.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+        });
+        
+        // Image upload functionality
+        const imageUpload = document.getElementById('imageUpload');
+        const profileImage = document.getElementById('profileImage');
+        const imagePlaceholder = document.getElementById('imagePlaceholder');
+        
+        // Check if current image loads, show placeholder if not
+        profileImage.onerror = function() {
+            profileImage.style.display = 'none';
+            imagePlaceholder.style.display = 'flex';
+        };
+        
+        imageUpload.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                
+                reader.onload = function(event) {
+                    profileImage.src = event.target.result;
+                    profileImage.style.display = 'block';
+                    imagePlaceholder.style.display = 'none';
+                    
+                    // Save to localStorage for persistence
+                    localStorage.setItem('profileImage', event.target.result);
+                };
+                
+                reader.readAsDataURL(file);
+            }
+        });
+        
+        // Load saved image from localStorage on page load
+        window.addEventListener('load', function() {
+            const savedImage = localStorage.getItem('profileImage');
+            if (savedImage) {
+                profileImage.src = savedImage;
+                profileImage.style.display = 'block';
+                imagePlaceholder.style.display = 'none';
+            }
+            
+            // Add typing effect to hero title
+            const heroTitle = document.querySelector('.hero h1');
+            const originalText = heroTitle.textContent;
+            heroTitle.textContent = '';
+            let i = 0;
+            
+            function typeWriter() {
+                if (i < originalText.length) {
+                    heroTitle.textContent += originalText.charAt(i);
+                    i++;
+                    setTimeout(typeWriter, 100);
+                }
+            }
+            
+            // Start typing effect
+            setTimeout(typeWriter, 500);
+        });
+        
+        // Add floating animation to profile frame
+        const profileFrame = document.querySelector('.profile-frame');
+        let angle = 0;
+        
+        function animateFrame() {
+            angle += 0.5;
+            const x = Math.sin(angle * Math.PI / 180) * 3;
+            const y = Math.cos(angle * Math.PI / 180) * 3;
+            
+            profileFrame.style.transform = `translate(${x}px, ${y}px) rotate(${angle}deg)`;
+            
+            requestAnimationFrame(animateFrame);
+        }
+        
+        // Start animation
+        animateFrame();
+    </script>
+</body>
+</html>
